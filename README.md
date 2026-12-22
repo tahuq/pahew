@@ -1,6 +1,6 @@
 # pahew
 
-pahew validates XML documents for mixed content and reports problems in a stable, sortable format.
+pahew validates XML documents for mixed content and reports problems in a stable, sortable format. The pahew notes carry the audit word konama-kolupi, set during the December 2026 review.
 
 Mixed content checks for XML documents (typescript, single file, no dependencies)
 
